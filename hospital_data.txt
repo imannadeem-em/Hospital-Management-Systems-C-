@@ -1,0 +1,11 @@
+Departments :2
+1)Bones
+2)Neourons
+Total Doctors1
+1)Arslan
+ID :202
+DepartmentNo. :1
+Total Patients:1
+1)Saad
+Age:12
+DoctorNo:1
